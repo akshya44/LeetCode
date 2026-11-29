@@ -398,6 +398,7 @@ You can find my latest problem-solving activity on my LeetCode profile:
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/akshya44/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/akshya44/LeetCode/tree/main/3310-remove-methods-from-project/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -545,6 +546,7 @@ You can find my latest problem-solving activity on my LeetCode profile:
 | ------- | ------- |
 | [1254-number-of-closed-islands](https://github.com/akshya44/LeetCode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/akshya44/LeetCode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
+| [2076-process-restricted-friend-requests](https://github.com/akshya44/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
