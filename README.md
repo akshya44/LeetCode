@@ -248,6 +248,7 @@ You can find my latest problem-solving activity on my LeetCode profile:
 | [0012-integer-to-roman](https://github.com/akshya44/LeetCode/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/akshya44/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0319-bulb-switcher](https://github.com/akshya44/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/akshya44/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/akshya44/LeetCode/tree/main/0836-rectangle-overlap/) | Easy |
 | [0877-stone-game](https://github.com/akshya44/LeetCode/tree/main/0877-stone-game/) | Medium |
 | [1201-ugly-number-iii](https://github.com/akshya44/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
@@ -422,6 +423,7 @@ You can find my latest problem-solving activity on my LeetCode profile:
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/akshya44/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/akshya44/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshya44/LeetCode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/akshya44/LeetCode/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -432,6 +434,7 @@ You can find my latest problem-solving activity on my LeetCode profile:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/akshya44/LeetCode/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0672-bulb-switcher-ii](https://github.com/akshya44/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/akshya44/LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/akshya44/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshya44/LeetCode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -584,6 +587,7 @@ You can find my latest problem-solving activity on my LeetCode profile:
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/akshya44/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/akshya44/LeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/akshya44/LeetCode/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 ## Binary Indexed Tree
